@@ -7,4 +7,4 @@
 berks
 ```
 
-> Berksfileに記述されたCookbookが`~/.cookbooks`にインストールされる
+> Berksfileに記述されたCookbookが`~/.berkshelf/cookbooks/`にインストールされる
