@@ -1,5 +1,5 @@
 *****
-## knife-solo
+## knife solo
 
 Chef Soloの実行をリモートで行うUtility。
 
