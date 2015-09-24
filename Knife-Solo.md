@@ -24,7 +24,7 @@ sudo knife solo bootstrap ${NODE_NAME}
 * クックブックを作成
 
 ```
-knife cookbook create${COOK_BOOK_NAME} -o site-cookbooks
+knife cookbook create ${COOK_BOOK_NAME} -o site-cookbooks
 ```
 
 * Nodeをプロビジョニングする
