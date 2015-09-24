@@ -5,12 +5,12 @@
 
 > pw: vagrant
 
-* VagrantでCentOS-6.5を構築する
+* VagrantでCentOS-6.7を構築する
 
 ```
 vagrant box add ${VM_NAME} http://opscode-vm-bento.s3.amazonaws.com/vagrant/virtualbox/opscode_centos-6.7_chef-provisionerless.box
 ```
-> opscode-centos-6.5
+> opscode-centos-6.7
 
 * Vagrantを初期化
 
